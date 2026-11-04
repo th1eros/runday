@@ -1,0 +1,11 @@
+namespace Runday.Domain.Entities;
+
+public class Workout {
+    public Guid Id { get; set; } = Guid.NewGuid();
+    public Guid UserId { get; set; } 
+    public string Name { get; set; } = string.Empty;
+    public DateTime Date { get; set; }
+    public double PlannedDistanceKm { get; set; }
+    public TimeSpan PlannedDuration { get; set; }
+    public string Status { get; set; } = "Planned";
+}
