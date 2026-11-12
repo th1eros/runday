@@ -8,4 +8,5 @@ public class Workout {
     public double PlannedDistanceKm { get; set; }
     public TimeSpan PlannedDuration { get; set; }
     public string Status { get; set; } = "Planned";
+    public bool IsDeleted { get; set; } = false;
 }

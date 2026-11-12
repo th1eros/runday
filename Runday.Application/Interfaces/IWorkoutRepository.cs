@@ -2,9 +2,10 @@ using Runday.Domain.Entities;
 
 namespace Runday.Application.Interfaces;
 
-public interface IWorkoutRepository {
-    Task<IEnumerable<Workout>> GetAllByUserIdAsync(Guid userId);
+public interface IWorkoutRepository
+{
     Task<Workout?> GetByIdAsync(Guid id);
+    Task<IEnumerable<Workout>> GetByUserIdAsync(Guid userId);
     Task AddAsync(Workout workout);
-    Task SaveChangesAsync();
+    Task UpdateAsync(Workout workout); 
 }
