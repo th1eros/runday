@@ -1,7 +1,116 @@
+# ==========================================
+# .NET / ASP.NET Core
+# ==========================================
+
 [Bb]in/
 [Oo]bj/
 .vs/
-*.user
-*.suo
 .dotnet/
 artifacts/
+TestResults/
+*.user
+*.suo
+*.cache
+*.pdb
+*.dll
+*.exe
+
+# Logs
+logs/
+*.log
+
+# Visual Studio
+*.rsuser
+*.sln.docstates
+
+# ==========================================
+# Node.js / React / TypeScript / Vite
+# ==========================================
+
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.nyc_output/
+lib-cov/
+.cache/
+.vite/
+.turbo/
+
+# Package managers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Manifests redundantes na raiz de frontend
+/frontend/package.json
+/frontend/package-lock.json
+
+# Backups de migrations substituidas
+/backup-migrations/
+
+# ==========================================
+# Environment variables / Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+*.cer
+
+# ==========================================
+# SQLite / Databases
+# ==========================================
+
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Runtime files
+# ==========================================
+
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# IDEs / Editors
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# Operating systems
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+bower_components/
+report.[0-9]*.[0-9]*.[a-z0-9.-]*.json
